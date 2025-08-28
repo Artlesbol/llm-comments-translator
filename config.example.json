@@ -1,0 +1,12 @@
+{
+  "api_config": {
+    "url": "https://api.siliconflow.cn/v1/chat/completions",
+    "model": "Qwen/QwQ-32B",
+    "token": "your_api_token_here"
+  },
+  "translation_config": {
+    "max_retries": 3,
+    "timeout": 30,
+    "temperature": 0.1
+  }
+}
